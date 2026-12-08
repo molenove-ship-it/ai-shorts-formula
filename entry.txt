@@ -1,0 +1,1 @@
+HOOK 0-2s: alarm CU, 'My AI farmed overnight — then broke.' Loop: what broke? CAPS: word-by-word bold white, yellow $/times, low 3rd. BEATS 0-2 hook, 2-7 balance↑, 7-17 agent 02/03:30/05, 17-23 fail, 23-30 balance now, 'tomorrow: fix?' TOOLS: Veo3+ElevenLabs+CapCut, 9:16/30fps.
